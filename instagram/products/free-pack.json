@@ -1,0 +1,32 @@
+{"title":"25 AI prompts that give you an hour back","sections":[
+{"name":"Email & messages","prompts":[
+["Write it for me","Write a polite but firm email to [person] about [issue]. Under 100 words. UK English."],
+["Reply fast","Here's an email I received: [paste]. Draft a reply that [says yes / says no / asks for more time]. Keep it friendly and short."],
+["Fix my tone","Rewrite this message so it sounds confident and clear, not defensive: [paste]."],
+["Chase without nagging","Write a short follow-up to someone who hasn't replied in a week about [topic]. Friendly, no guilt-tripping."],
+["Inbox triage","Here are the subject lines of my unread emails: [paste]. Group them into: reply today, reply this week, read later, ignore."]]},
+{"name":"Planning your day & week","prompts":[
+["2-minute day plan","Here's everything on my mind: [brain-dump]. Sort it into must do today, can wait, delegate, delete. Then time-block the must-dos between [start] and [finish] with breaks."],
+["Weekly reset","Here's what I got done this week and what's still open: [paste]. Give me my top 3 priorities for next week and what to drop."],
+["Break it down","Turn this goal into a 4-week plan with one small step per day: [goal]."],
+["Procrastination buster","I keep putting off [task]. Give me the smallest possible first step that takes under 5 minutes."],
+["Realistic estimate","How long will these tasks realistically take? Add a 25% buffer and flag anything I'm likely underestimating: [list]."]]},
+{"name":"Meetings","prompts":[
+["Agenda in seconds","Create a 30-minute meeting agenda for [purpose] with timings and the decision we need by the end."],
+["Notes to actions","Here are my rough meeting notes: [paste]. Turn them into a summary, decisions made, and actions with owners."],
+["Should this be a meeting?","Here's what I want to discuss: [topic]. Could this be an email instead? If so, write the email."],
+["Prep me","I have a meeting with [person/role] about [topic]. What questions will they likely ask, and what should I have ready?"],
+["Say it shorter","Turn this update into 3 bullet points I can say in under 60 seconds: [paste]."]]},
+{"name":"Decisions & thinking","prompts":[
+["Pros, cons, verdict","Give me the pros, cons and a clear recommendation for: [decision]. Ask me 3 questions first if you need more context."],
+["Devil's advocate","Here's my plan: [plan]. Argue against it as hard as you can, then tell me which objections actually matter."],
+["10-10-10","How will I feel about [decision] in 10 minutes, 10 months and 10 years? Help me think it through."],
+["Spot the risk","What could go wrong with [plan]? List the top 5 risks and one way to reduce each."],
+["Explain it simply","Explain [topic] like I'm smart but new to it, in under 150 words, with one real-world example."]]},
+{"name":"Life admin","prompts":[
+["Meal plan & shop","Plan 5 quick weeknight dinners for [number] people, under 30 minutes each, and give me one combined shopping list grouped by aisle."],
+["Complaint letter","Write a complaint to [company] about [problem]. Include what happened, what I want, and a reasonable deadline. Calm, firm tone."],
+["Budget check","Here are my monthly outgoings: [paste]. Group them, show the total per group, and point out 3 places I could cut back."],
+["Trip planner","Plan a [number]-day trip to [place] for [who]. Mix of must-sees and quiet time. Keep travel between places short."],
+["Learn anything in a week","I want to learn the basics of [skill] in 7 days, 20 minutes a day. Give me a day-by-day plan with free resources."]]}
+]}

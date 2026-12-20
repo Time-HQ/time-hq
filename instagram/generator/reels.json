@@ -1,0 +1,67 @@
+[
+ {
+  "id": "02-stop-writing-emails",
+  "cards": [
+   {
+    "big": "Stop writing emails <em>from scratch.</em>"
+   },
+   {
+    "big": "Paste this into ChatGPT 👇"
+   },
+   {
+    "prompt": "Write a polite but firm email to [person] about [issue]. Under 100 words. UK English."
+   },
+   {
+    "big": "Done in <em>10 seconds.</em>"
+   },
+   {
+    "big": "Follow <em>@time.hq</em>",
+    "small": "One time-saving shortcut, every week"
+   }
+  ]
+ },
+ {
+  "id": "06-phone-meeting-notes",
+  "cards": [
+   {
+    "big": "Your phone can write your <em>meeting notes</em> for you."
+   },
+   {
+    "big": "Open a free transcription app.",
+    "small": "e.g. Otter.ai"
+   },
+   {
+    "big": "Hit record. Put the phone <em>down.</em>"
+   },
+   {
+    "big": "Get the full text + a summary after."
+   },
+   {
+    "big": "Follow <em>@time.hq</em>",
+    "small": "One shortcut that saves you time, every week"
+   }
+  ]
+ },
+ {
+  "id": "09-notebooklm-podcast",
+  "cards": [
+   {
+    "big": "This free tool turns any PDF into a <em>podcast.</em>"
+   },
+   {
+    "big": "It's called <em>NotebookLM.</em>",
+    "small": "By Google. Free."
+   },
+   {
+    "big": "Upload → Audio Overview → Listen."
+   },
+   {
+    "big": "Long reports on your <em>commute.</em> Done."
+   },
+   {
+    "big": "Follow <em>@time.hq</em>",
+    "small": "One tool that gives you time back, every week"
+   }
+  ]
+ }
+]

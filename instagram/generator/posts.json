@@ -1,0 +1,40 @@
+[
+ {"id":"01-free-ai-tools","type":"carousel","slides":[
+  {"hook":"7 free AI tools that feel <em>illegal</em> to know","sub":"Swipe →"},
+  {"n":1,"title":"ChatGPT / Claude","body":"Your free assistant. Drafts emails, plans and summaries in seconds."},
+  {"n":2,"title":"Perplexity","body":"Search that gives you answers <b>with sources</b>, not 10 blue links."},
+  {"n":3,"title":"Canva Magic Write","body":"Captions and copy written for you, right inside your designs."},
+  {"n":4,"title":"Otter.ai","body":"Records your meetings and writes the notes for you."},
+  {"n":5,"title":"Gamma","body":"Type a topic. Get a full slide deck."},
+  {"n":6,"title":"Remove.bg","body":"Removes the background from any image in one click."},
+  {"n":7,"title":"NotebookLM","body":"Upload a PDF, ask it questions, or turn it into a podcast."},
+  {"cta":"Save this so you don't lose it 📌","sub":"Follow @time.hq for one new tool every week"}]},
+ {"id":"03-fewer-decisions","type":"quote","slides":[
+  {"quote":"You don't need more time. You need <em>fewer decisions.</em>"}]},
+ {"id":"04-2-minute-plan","type":"carousel","slides":[
+  {"hook":"Plan your <em>entire day</em> in 2 minutes (with AI)","sub":"Swipe →"},
+  {"n":1,"title":"Brain-dump","body":"Type everything on your mind into ChatGPT. Don't tidy it up."},
+  {"n":2,"title":"Sort it","body":"“Sort this into: must do today, can wait, delegate, delete.”"},
+  {"n":3,"title":"Time-block it","body":"“Put my must-do list into time blocks between 9 and 5, with breaks.”"},
+  {"n":4,"title":"Copy it over","body":"Drop the blocks straight into your calendar."},
+  {"title":"The result","body":"A clear plan before your first coffee ☕"},
+  {"cta":"Save it. Try it tomorrow morning.","sub":"Follow @time.hq"}]},
+ {"id":"05-five-prompts","type":"carousel","slides":[
+  {"hook":"5 prompts that save me <em>hours</em> every week","sub":"Swipe →"},
+  {"n":1,"title":"Summarise","body":"“Summarise this in 5 bullet points and list any actions for me.”"},
+  {"n":2,"title":"Reply","body":"“Draft a reply that says yes, but pushes the deadline to Friday.”"},
+  {"n":3,"title":"Decide","body":"“Give me the pros, cons and a recommendation for: [decision].”"},
+  {"n":4,"title":"Learn","body":"“Explain [topic] like I'm smart but new to it, in under 150 words.”"},
+  {"n":5,"title":"Plan","body":"“Turn this goal into a 4-week plan with weekly steps: [goal].”"},
+  {"cta":"Save these 📌","sub":"More every week at @time.hq"}]},
+ {"id":"07-automate-boring","type":"quote","slides":[
+  {"quote":"Automate the boring. <em>Protect the important.</em>"}]},
+ {"id":"08-three-lists","type":"carousel","slides":[
+  {"hook":"Too busy? Try the <em>3-list method</em>","sub":"Swipe →"},
+  {"n":1,"title":"Only I can do this","body":"The work that genuinely needs you."},
+  {"n":2,"title":"Someone (or something) else can","body":"People, apps or AI could handle it."},
+  {"n":3,"title":"Nobody needs to do this","body":"Be honest. It's usually longer than you think."},
+  {"title":"The shock","body":"Most people find half their week sits on lists 2 and 3."},
+  {"title":"Then act","body":"Hand list 2 to AI tools or other people. Bin list 3."},
+  {"cta":"Save this. Try it on Monday.","sub":"Follow @time.hq"}]}
+]
