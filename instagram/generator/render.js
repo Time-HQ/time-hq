@@ -81,7 +81,7 @@ function html(s, i, total, isSeries) {
   }
   if (!only.length || only.includes('profile-picture')) {
     await page.setViewportSize({ width: 1080, height: 1080 });
-    await shot(`<body style="margin:0;background:${CREAM}"><svg width="1080" height="1080"><circle cx="540" cy="540" r="390" fill="${RED}"/>${tick(507, 570, 8.2, '#fff')}</svg></body>`, path.join(OUT, 'profile-picture.jpg'));
+    await shot(`<body style="margin:0;background:${CREAM}"><svg width="1080" height="1080"><circle cx="540" cy="540" r="390" fill="${RED}"/>${tick(536, 530, 8.2, '#fff')}</svg></body>`, path.join(OUT, 'profile-picture.jpg'));
   }
   await browser.close();
 })();

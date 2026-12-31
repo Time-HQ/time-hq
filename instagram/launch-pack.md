@@ -12,7 +12,7 @@
 ```
 
 ## 3. Profile picture
-A simple icon, no face: a clock with a small lightning bolt, in one bold colour. I'll make it as a file.
+A simple icon, no face: a white tick in a red circle, on cream (output/profile-picture.jpg).
 
 ## 4. Brand style
 - Colours: cream background #E9E4D8, near-black text #111, one accent colour (red #FF4B2B)
