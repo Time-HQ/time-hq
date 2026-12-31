@@ -43,7 +43,7 @@ function cover(n) {
 }
 function html(s, i, total, isSeries) {
   let art = '', top = 712, size = 94, title = s.title, body = s.body || '', right = total > 1 ? `${i + 1}/${total}` : '', cls = '';
-  if (isSeries) { art = board(s.board); right = s.board ? `${s.board} of 40` : '40 to go'; if (!s.board) size = 80; }
+  if (isSeries) { art = board(s.board); right = s.board ? `${s.board} of 40` : ''; if (!s.board) size = 80; }
   else if (s.hook) { art = cover(s.dots); title = s.hook; body = s.sub || ''; top = 600; size = 116; }
   else if (s.quote) {
     title = s.quote; size = 116; top = 690;
@@ -71,8 +71,7 @@ function html(s, i, total, isSeries) {
     fs.mkdirSync(dir, { recursive: true });
     for (let i = 0; i < p.slides.length; i++) {
       const s = p.slides[i];
-      if (series && s.board === 0 && fs.existsSync(path.join(dir, '00-opening.jpg'))) continue; // already published, keep as is
-      const file = path.join(dir, `${String(series ? s.board : i + 1).padStart(2, '0')}.jpg`);
+      const file = path.join(dir, series && s.board === 0 ? '00-opening.jpg' : `${String(series ? s.board : i + 1).padStart(2, '0')}.jpg`);
       await shot(html(s, i, p.slides.length, series), file);
       const room = await page.evaluate(() => document.querySelector('.foot').getBoundingClientRect().top - document.querySelector('.text').getBoundingClientRect().bottom);
       if (room < 24) console.warn(`${p.id} slide ${i + 1}: text too close to the footer (${Math.round(room)}px)`);
