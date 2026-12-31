@@ -15,8 +15,8 @@
 A simple icon, no face: a clock with a small lightning bolt, in one bold colour. I'll make it as a file.
 
 ## 4. Brand style
-- Colours: off-white background, near-black text, one accent colour (electric blue #2D5BFF)
-- Font: bold sans-serif headings (Canva: "Montserrat ExtraBold"), plain body text
+- Colours: cream background #E9E4D8, near-black text #111, one accent colour (red #FF4B2B)
+- Font: bold sans-serif headings (Archivo, wide and extra bold), plain body text
 - Every carousel: hook slide → 5–7 value slides → "Save this + follow @time.hq" slide
 
 ## 5. First 9 posts (fills the 3×3 grid)
