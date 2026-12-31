@@ -2,7 +2,8 @@
  {"id":"40-decisions","type":"series","slides":[
   {"board":0,"title":"You don’t need more time. You need <em>fewer decisions.</em>","body":"We’re taking 40 off your plate, one post at a time."},
   {"board":1,"title":"Stop deciding <em>what’s for lunch.</em>","body":"Pick 5 lunches you like. Give each one a weekday. Repeat every week."},
-  {"board":2,"title":"Stop deciding <em>when to check email.</em>","body":"Open it at 11am and 4pm. Keep it closed the rest of the day."}]},
+  {"board":2,"title":"Stop deciding <em>when to check email.</em>","body":"Open it at 11am and 4pm. Keep it closed the rest of the day."},
+  {"board":3,"title":"Stop deciding <em>what to wear.</em>","body":"Pick 5 outfits on Sunday. Hang them in order. Take the next one."}]},
  {"id":"01-free-ai-tools","type":"carousel","slides":[
   {"hook":"7 free AI tools that feel <em>illegal</em> to know","dots":7,"sub":"Swipe →"},
   {"n":1,"title":"ChatGPT / Claude","body":"Your free assistant. Drafts emails, plans and summaries in seconds."},
@@ -11,7 +12,7 @@
   {"n":4,"title":"Otter.ai","body":"Records your meetings and writes the notes for you."},
   {"n":5,"title":"Gamma","body":"Type a topic. Get a full slide deck."},
   {"n":6,"title":"Remove.bg","body":"Removes the background from any image in one click."},
-  {"n":7,"title":"NotebookLM","body":"Upload a PDF, ask it questions, or turn it into a podcast."},
+  {"n":7,"title":"Gemini Notebook","body":"Upload a PDF, ask it questions, or turn it into a podcast."},
   {"cta":"Save this so you don't lose it","sub":"Follow @time.hq for one new tool every week"}]},
  {"id":"04-2-minute-plan","type":"carousel","slides":[
   {"hook":"Plan your <em>entire day</em> in 2 minutes (with AI)","dots":2,"sub":"Swipe →"},

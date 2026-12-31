@@ -1,5 +1,7 @@
 # Go live today: captions to paste
 
+> Old plan. The current captions and dates are in [captions.md](captions.md).
+
 ## Post 1: carousel "7 free AI tools" (9 slides: 01.jpg → 09.jpg, in order)
 ```
 7 free AI tools that feel illegal to know 🤫

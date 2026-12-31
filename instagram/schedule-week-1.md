@@ -1,5 +1,7 @@
 # Week 1 schedule: posts 4–9 (all at 12:30pm)
 
+> Old plan. The current captions and dates are in [captions.md](captions.md).
+
 How to schedule: create the post as normal → on the caption screen tap **More options** (or **Advanced settings**) → **Schedule** → pick the date and time.
 
 ---
