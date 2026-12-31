@@ -43,8 +43,8 @@ function cover(n) {
   return s;
 }
 function html(s, i, total, isSeries) {
-  let art = '', top = 712, size = 94, title = s.title, body = s.body || '', right = total > 1 ? `${i + 1}/${total}` : '', cls = '';
-  if (isSeries) { art = board(s.board); right = s.board ? `${s.board} of 40` : ''; if (!s.board) size = 80; }
+  let art = '', top = 712, size = 94, title = s.title, body = s.body || '', cls = '';
+  if (isSeries) { art = board(s.board); if (!s.board) size = 80; }
   else if (s.hook) { art = cover(s.dots); title = s.hook; body = s.sub || ''; top = 600; size = 116; }
   else if (s.quote) {
     title = s.quote; size = 116; top = 690;
@@ -59,7 +59,7 @@ function html(s, i, total, isSeries) {
   }
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><style>${css}</style></head><body class="${cls}"><svg width="${W}" height="600">${art}</svg>
   <div class="text" style="top:${top}px"><h1 style="font-size:${size}px">${title}</h1>${body ? `<p${isSeries ? ' style="font-size:42px"' : ''}>${body}</p>` : ''}</div>
-  <div class="foot"><div class="name">time<i></i>hq</div><div>${right}</div></div></body></html>`;
+  <div class="foot"><div class="name">time<i></i>hq</div></div></body></html>`;
 }
 // Logo files: round-crop-safe profile picture, icon and name, on light, dark and transparent backgrounds
 async function logo(browser, page) {
