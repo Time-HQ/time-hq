@@ -4,6 +4,8 @@
   {"board":1,"title":"Stop deciding <em>what’s for lunch.</em>","body":"Pick 5 lunches you like. Give each one a weekday. Repeat every week."},
   {"board":2,"title":"Stop deciding <em>when to check email.</em>","body":"Open it at 11am and 4pm. Keep it closed the rest of the day."},
   {"board":3,"title":"Stop deciding <em>what to wear.</em>","body":"Pick 5 outfits on Sunday. Hang them in order. Take the next one."}]},
+ {"id":"10-decision-score","type":"score","slides":[
+  {"title":"Decided before 9am? <em>1 point each.</em>","list":["Snooze or get up","What to wear","What’s for breakfast","Tea or coffee","Reply now or later","What to do first"],"body":"Comment your score."}]},
  {"id":"01-free-ai-tools","type":"carousel","slides":[
   {"hook":"7 free AI tools that feel <em>illegal</em> to know","dots":7,"sub":"Swipe →"},
   {"n":1,"title":"ChatGPT / Claude","body":"Your free assistant. Drafts emails, plans and summaries in seconds."},

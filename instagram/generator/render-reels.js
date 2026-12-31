@@ -22,6 +22,8 @@ h2{font-stretch:112%;font-weight:850;font-size:78px;line-height:1.04;letter-spac
 .brand i,.logo i{display:inline-block;width:.24em;height:.24em;border-radius:50%;background:#FF4B2B;margin:0 .06em 0 .08em}.red .brand i{background:#111}
 .logo{font-stretch:112%;font-weight:850;font-size:150px;letter-spacing:-7px;margin-top:90px;transform-origin:0 50%}
 .follow{font-weight:650;font-size:50px;margin-top:20px}
+.spin{flex:none;align-self:center;width:700px;height:700px;border-radius:50%;background:#FF4B2B;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-stretch:112%;font-weight:850;font-size:128px;line-height:.98;letter-spacing:-5px;padding:40px;margin:48px 0}
+.after{font-stretch:108%;font-weight:800;font-size:60px;letter-spacing:-2px;line-height:1.1}
 </style><body></body><script>
 const C=x=>Math.max(0,Math.min(1,x)), out=x=>1-Math.pow(1-C(x),4), pop=x=>{x=C(x);return x===0?0:1+2.2*Math.pow(x-1,3)+1.2*Math.pow(x-1,2)};
 const tickPath='M-24 2l17 18 32-36';
@@ -38,6 +40,7 @@ function build(r){let t=0;S=r.scenes.map((s,i)=>{const o={...s,at:t};t+=s.d;cons
  if(s.type==='board'){let g='';for(let k=0;k<40;k++){const x=52+(k%8)*107,y=52+Math.floor(k/8)*107;g+='<circle cx="'+x+'" cy="'+y+'" r="42" fill="'+(k<s.n-1?'#FF4B2B':'none')+'" stroke="'+(k<s.n-1?'#FF4B2B':'#111')+'" stroke-width="5"/>'}
   const x=52+((s.n-1)%8)*107,y=52+Math.floor((s.n-1)/8)*107;
   h='<svg width="856" height="532" style="overflow:visible;margin-bottom:80px">'+g+'<g transform="translate('+x+' '+y+')"><g class="hit"><circle r="54" fill="#FF4B2B"/><path d="'+tickPath+'" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></g></g></svg><h1 style="font-size:116px">'+words(s.text)+'</h1>'}
+if(s.type==='spin')h='<h1 style="font-size:108px">'+words(s.text)+'</h1><div class="spin"></div><div class="after">'+s.after+'</div>';
  if(s.type==='end')h='<h1 style="font-size:104px">'+words(s.text)+'</h1><div class="logo">time<i></i>hq</div><div class="follow">Follow for one less decision</div>';
  el.innerHTML='<div class="in">'+h+'</div>'+(s.type==='end'?'':'<div class="brand">time<i></i>hq</div>');document.body.append(el);o.el=el;return o});return t}
 // shrink any headline whose longest word is wider than the safe area
@@ -50,6 +53,7 @@ function draw(t){S.forEach((s,i)=>{const u=t-s.at,next=S[i+1],vis=u>=0&&(!next||
  if(first&&s.type==='big')q('h1').forEach(h=>{h.style.transformOrigin='0 50%';h.style.transform='scale('+(1.06-.06*out(u/.6))+')'});
  if(s.type==='stack')q('.line').forEach((l,j)=>{const p=j===0?1:out((u-.25-j*.3)/.18);l.style.opacity=p;l.style.transform='translateX('+(1-p)*-60+'px)'});
  if(s.type==='rows')q('.row').forEach((l,j)=>{const a=.3+j*.42,p=out((u-a)/.3);l.style.opacity=p;l.style.transform='translateY('+(1-p)*40+'px)';const f=l.querySelector('.fill');if(f)f.style.transform='scale('+pop((u-a-.22)/.3)+')'});
+if(s.type==='spin'){const e=q('.spin')[0],w=s.words[Math.floor(u*s.rate+.001)%s.words.length],m=Math.max(...w.split(' ').map(x=>x.length));e.textContent=w;e.style.fontSize=Math.min(140,960/m)+'px'}
  if(s.type==='prompt'){const n=Math.floor(C((u-.35)/3.2)*s.text.length),d=s.text.slice(0,n).replace(/\\[([^\\]]*)(\\]|$)/g,'<em>[$1$2</em>');q('.prompt')[0].innerHTML=d+(n<s.text.length?'<span style="border-left:7px solid #FF4B2B;margin-left:6px"></span>':'')}
  if(s.type==='board')q('.hit')[0].style.transform='scale('+pop((u-.75)/.35)+')';
  if(s.type==='end')q('.logo')[0].style.transform='scale('+(.7+.3*pop((u-.5)/.4))+')',q('.logo,.follow').forEach(e=>e.style.opacity=C((u-.5)/.2));
@@ -59,7 +63,7 @@ function draw(t){S.forEach((s,i)=>{const u=t-s.at,next=S[i+1],vis=u>=0&&(!next||
 function sound(r, total, file) {
   const a = new Float32Array(Math.ceil(total * RATE));
   const add = (at, len, f) => { const s = Math.floor(at * RATE); for (let i = 0; i < len * RATE && s + i < a.length; i++) a[s + i] += f(i / RATE); };
-  for (let t = 0; t < total - 1; t += .5) add(t, .05, x => .10 * Math.sin(2 * Math.PI * (Math.round(t * 2) % 2 ? 1500 : 1900) * x) * Math.exp(-x * 130));
+  if (r.scenes[0].type !== 'spin') for (let t = 0; t < total - 1; t += .5) add(t, .05, x => .10 * Math.sin(2 * Math.PI * (Math.round(t * 2) % 2 ? 1500 : 1900) * x) * Math.exp(-x * 130));
   const pop = (at, k = 0) => add(at, .16, x => .34 * Math.sin(2 * Math.PI * ((430 + k * 55) * x + 900 * x * x)) * Math.exp(-x * 26));
   const tap = at => add(at, .07, x => .22 * Math.sin(2 * Math.PI * 240 * x) * Math.exp(-x * 60));
   let at = 0;
@@ -68,6 +72,7 @@ function sound(r, total, file) {
     if (s.type === 'stack') s.lines.forEach((_, j) => tap(at + .25 + j * .3));
     if (s.type === 'rows') s.rows.forEach((x, j) => x[2] === false ? tap(at + .5 + j * .42) : pop(at + .54 + j * .42, j));
     if (s.type === 'prompt') for (let k = 0; k < 40; k++) add(at + .35 + k * .08, .02, x => .07 * Math.sin(2 * Math.PI * (2100 + (k * 37 % 5) * 160) * x) * Math.exp(-x * 220));
+    if (s.type === 'spin') for (let k = 0; k < s.d * s.rate; k++) add(at + k / s.rate, .03, x => .16 * Math.sin(2 * Math.PI * (k % 4 ? 1250 : 1700) * x) * Math.exp(-x * 170));
     if (s.type === 'board') { pop(at + .78, 4); pop(at + .9, 8); }
     if (s.type === 'end') [0, 4, 7].forEach((n, j) => add(at + .5 + j * .09, .9, x => .16 * Math.sin(2 * Math.PI * 392 * Math.pow(2, n / 12) * x) * Math.exp(-x * 5)));
     at += s.d;

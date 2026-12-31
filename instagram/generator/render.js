@@ -14,6 +14,7 @@ svg{position:absolute;left:84px;top:84px;overflow:visible}
 h1{font-stretch:112%;font-weight:850;font-size:94px;line-height:1;letter-spacing:-3.5px;text-wrap:balance}
 em{font-style:normal;color:${RED}}
 p{margin-top:32px;font-weight:550;font-size:48px;line-height:1.3;max-width:890px;text-wrap:balance}
+.li{display:flex;align-items:center;gap:32px;height:112px;border-top:5px solid ${INK};font-stretch:108%;font-weight:750;font-size:52px;letter-spacing:-1.5px}
 .foot{position:absolute;left:84px;right:84px;bottom:76px;display:flex;justify-content:space-between;font-weight:800;font-size:34px}
 .foot i{display:inline-block;width:.24em;height:.24em;border-radius:50%;background:${RED};margin:0 .06em 0 .08em}
 .foot .name{font-stretch:112%;font-weight:850;letter-spacing:-1.2px}
@@ -45,6 +46,10 @@ function cover(n) {
 function html(s, i, total, isSeries) {
   let art = '', top = 712, size = 94, title = s.title, body = s.body || '', cls = '';
   if (isSeries) { art = board(s.board); if (!s.board) size = 80; }
+  else if (s.list) {
+    top = 84; size = 92; body = '';
+    title = s.title + `</h1><div style="margin-top:44px">${s.list.map(x => `<div class="li"><svg width="64" height="64" style="position:static;flex:none"><circle cx="32" cy="32" r="29" fill="none" stroke="${INK}" stroke-width="5"/></svg>${x}</div>`).join('')}</div><h1 style="font-size:64px;letter-spacing:-2px;margin-top:40px;color:${RED}">${s.body}`;
+  }
   else if (s.hook) { art = cover(s.dots); title = s.hook; body = s.sub || ''; top = 600; size = 116; }
   else if (s.quote) {
     title = s.quote; size = 116; top = 690;

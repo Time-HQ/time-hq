@@ -1,30 +1,8 @@
 [
- {"id":"d01-lunch","cover":2.1,"scenes":[
-  {"type":"stack","d":2.5,"title":"Every single day:","lines":["Mon","Tue","Wed","Thu","Fri"],"say":"What’s for lunch?"},
-  {"type":"big","d":1.5,"red":true,"text":"Decide <em>once.</em>"},
-  {"type":"rows","d":3.9,"title":"5 lunches you like. One per weekday.","rows":[["Mon","Soup"],["Tue","Wrap"],["Wed","Pasta"],["Thu","Salad"],["Fri","Leftovers"]]},
-  {"type":"board","d":2.6,"n":1,"text":"One decision <em>gone.</em>"},
-  {"type":"end","d":2.6,"text":"Send this to someone who can <em>never pick lunch.</em>"}]},
- {"id":"d02-email","cover":2.1,"scenes":[
-  {"type":"stack","d":2.5,"title":"Just one quick look…","lines":["9:02","9:11","9:19","9:34","9:41"],"say":"Check email?"},
-  {"type":"big","d":1.5,"red":true,"text":"Pick <em>two times.</em>"},
-  {"type":"rows","d":3.6,"title":"Then close the tab.","rows":[["11am","Open it"],["4pm","Open it"],["The rest","Closed",false]]},
-  {"type":"board","d":2.6,"n":2,"text":"Two decisions <em>gone.</em>"},
-  {"type":"end","d":2.6,"text":"Send this to someone who <em>lives in their inbox.</em>"}]},
- {"id":"02-stop-writing-emails","cover":1.4,"scenes":[
-  {"type":"big","d":2.2,"text":"Stop writing emails <em>from scratch.</em>"},
-  {"type":"big","d":1.5,"red":true,"text":"Paste this into any <em>AI chat.</em>"},
-  {"type":"prompt","d":5.6,"text":"Write a polite but firm email to [person] about [issue]. Under 100 words. UK English."},
-  {"type":"big","d":2.0,"text":"Swap the red bits. Read it. <em>Send it.</em>"},
-  {"type":"end","d":2.6,"text":"Save this for your next <em>awkward email.</em>"}]},
- {"id":"06-phone-meeting-notes","cover":1.4,"scenes":[
-  {"type":"big","d":2.3,"text":"Your phone can write your <em>meeting notes.</em>"},
-  {"type":"rows","d":4.4,"title":"Here’s how.","rows":[["1","Tell everyone"],["2","Hit record"],["3","Phone down"],["4","Read the summary"]]},
-  {"type":"big","d":2.2,"red":true,"text":"Use an app like <em>Otter.ai</em>"},
-  {"type":"end","d":2.6,"text":"Send this to whoever <em>always takes the notes.</em>"}]},
- {"id":"09-pdf-to-podcast","cover":1.4,"scenes":[
-  {"type":"big","d":2.3,"text":"Turn any PDF into <em>a podcast.</em>"},
-  {"type":"big","d":1.7,"red":true,"text":"It’s called <em>Gemini Notebook.</em>"},
-  {"type":"rows","d":4.0,"title":"Three steps.","rows":[["1","Add your PDF"],["2","Audio Overview"],["3","Press play"]]},
-  {"type":"end","d":2.8,"text":"Send this to someone with <em>too much to read.</em>"}]}
+ {"id": "d01-lunch", "cover": 2.1, "scenes": [{"type": "stack", "d": 2.5, "title": "Every single day:", "lines": ["Mon", "Tue", "Wed", "Thu", "Fri"], "say": "What’s for lunch?"}, {"type": "big", "d": 1.5, "red": true, "text": "Decide <em>once.</em>"}, {"type": "rows", "d": 3.9, "title": "5 lunches you like. One per weekday.", "rows": [["Mon", "Soup"], ["Tue", "Wrap"], ["Wed", "Pasta"], ["Thu", "Salad"], ["Fri", "Leftovers"]]}, {"type": "board", "d": 2.6, "n": 1, "text": "One decision <em>gone.</em>"}, {"type": "end", "d": 2.6, "text": "Send this to someone who can <em>never pick lunch.</em>"}]},
+ {"id": "d02-email", "cover": 2.1, "scenes": [{"type": "stack", "d": 2.5, "title": "Just one quick look…", "lines": ["9:02", "9:11", "9:19", "9:34", "9:41"], "say": "Check email?"}, {"type": "big", "d": 1.5, "red": true, "text": "Pick <em>two times.</em>"}, {"type": "rows", "d": 3.6, "title": "Then close the tab.", "rows": [["11am", "Open it"], ["4pm", "Open it"], ["The rest", "Closed", false]]}, {"type": "board", "d": 2.6, "n": 2, "text": "Two decisions <em>gone.</em>"}, {"type": "end", "d": 2.6, "text": "Send this to someone who <em>lives in their inbox.</em>"}]},
+ {"id": "02-stop-writing-emails", "cover": 1.4, "scenes": [{"type": "big", "d": 2.2, "text": "Stop writing emails <em>from scratch.</em>"}, {"type": "big", "d": 1.5, "red": true, "text": "Paste this into any <em>AI chat.</em>"}, {"type": "prompt", "d": 5.6, "text": "Write a polite but firm email to [person] about [issue]. Under 100 words. UK English."}, {"type": "big", "d": 2.0, "text": "Swap the red bits. Read it. <em>Send it.</em>"}, {"type": "end", "d": 2.6, "text": "Save this for your next <em>awkward email.</em>"}]},
+ {"id": "06-phone-meeting-notes", "cover": 1.4, "scenes": [{"type": "big", "d": 2.3, "text": "Your phone can write your <em>meeting notes.</em>"}, {"type": "rows", "d": 4.4, "title": "Here’s how.", "rows": [["1", "Tell everyone"], ["2", "Hit record"], ["3", "Phone down"], ["4", "Read the summary"]]}, {"type": "big", "d": 2.2, "red": true, "text": "Use an app like <em>Otter.ai</em>"}, {"type": "end", "d": 2.6, "text": "Send this to whoever <em>always takes the notes.</em>"}]},
+ {"id": "09-pdf-to-podcast", "cover": 1.4, "scenes": [{"type": "big", "d": 2.3, "text": "Turn any PDF into <em>a podcast.</em>"}, {"type": "big", "d": 1.7, "red": true, "text": "It’s called <em>Gemini Notebook.</em>"}, {"type": "rows", "d": 4.0, "title": "Three steps.", "rows": [["1", "Add your PDF"], ["2", "Audio Overview"], ["3", "Press play"]]}, {"type": "end", "d": 2.8, "text": "Send this to someone with <em>too much to read.</em>"}]},
+ {"id": "g01-dinner-picker", "cover": 0.4, "scenes": [{"type": "spin", "d": 8, "rate": 7.5, "text": "Screenshot this. <em>That’s dinner.</em>", "after": "No changing your mind.", "words": ["Pasta", "Curry", "Beans on toast", "Stir-fry", "Tacos", "Soup", "Pizza", "Omelette", "Jacket potato", "Noodles", "Burgers", "Chilli", "Fish fingers", "Risotto", "Fajitas", "Sausage & mash", "Ramen", "Big salad", "Leftovers", "Takeaway"]}]}
 ]
