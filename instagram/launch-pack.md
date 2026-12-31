@@ -12,7 +12,7 @@
 ```
 
 ## 3. Profile picture
-A simple icon, no face: a white tick in a red circle, on cream (output/profile-picture.jpg).
+The letter t with a red dot, cream on black (output/logo/profile-picture.jpg). Name logo and transparent versions are in the same folder.
 
 ## 4. Brand style
 - Colours: cream background #E9E4D8, near-black text #111, one accent colour (red #FF4B2B)

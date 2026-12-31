@@ -15,8 +15,9 @@ h1{font-stretch:112%;font-weight:850;font-size:94px;line-height:1;letter-spacing
 em{font-style:normal;color:${RED}}
 p{margin-top:32px;font-weight:550;font-size:48px;line-height:1.3;max-width:890px;text-wrap:balance}
 .foot{position:absolute;left:84px;right:84px;bottom:76px;display:flex;justify-content:space-between;font-weight:800;font-size:34px}
-.foot span{color:${RED}}
-.red{background:${RED};color:#fff}.red em,.red .foot span{color:${INK}}`;
+.foot i{display:inline-block;width:.24em;height:.24em;border-radius:50%;background:${RED};margin:0 .06em 0 .08em}
+.foot .name{font-stretch:112%;font-weight:850;letter-spacing:-1.2px}
+.red{background:${RED};color:#fff}.red em{color:${INK}}.red .foot i{background:${INK}}`;
 const tick = (x, y, k, c) => `<path d="M${x-24*k} ${y+2*k}l${17*k} ${18*k} ${32*k} ${-36*k}" fill="none" stroke="${c}" stroke-width="${11*k}" stroke-linecap="round" stroke-linejoin="round"/>`;
 const dot = (x, y, r, on, c = RED) => `<circle cx="${x}" cy="${y}" r="${on ? r : r - 2.5}" fill="${on ? c : 'none'}" stroke="${on ? 'none' : (c === RED ? INK : c)}" stroke-width="5"/>`;
 // 8 x 5 board: one more circle filled per post in the series
@@ -58,7 +59,27 @@ function html(s, i, total, isSeries) {
   }
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><style>${css}</style></head><body class="${cls}"><svg width="${W}" height="600">${art}</svg>
   <div class="text" style="top:${top}px"><h1 style="font-size:${size}px">${title}</h1>${body ? `<p${isSeries ? ' style="font-size:42px"' : ''}>${body}</p>` : ''}</div>
-  <div class="foot"><div>time<span>.hq</span></div><div>${right}</div></div></body></html>`;
+  <div class="foot"><div class="name">time<i></i>hq</div><div>${right}</div></div></body></html>`;
+}
+// Logo files: round-crop-safe profile picture, icon and name, on light, dark and transparent backgrounds
+async function logo(browser, page) {
+  const dir = path.join(OUT, 'logo'); fs.mkdirSync(dir, { recursive: true });
+  const base = `<!DOCTYPE html><style>${css} body{width:auto;height:auto;background:none;display:flex;align-items:center;justify-content:center}svg{position:static}.w{font-stretch:112%;font-weight:850;font-size:400px;letter-spacing:-19px;line-height:1}.w i{display:inline-block;width:.24em;height:.24em;border-radius:50%;background:${RED};margin:0 .06em 0 .09em}</style>`;
+  const icon = (c, k) => `<svg width="${1080 * k}" height="${1080 * k}" viewBox="-100 -100 200 200"><g transform="translate(-4 12)"><text x="-86" y="66" font-family="Archivo" font-weight="900" font-size="230" style="font-stretch:112%" fill="${c}">t</text><circle cx="58" cy="38" r="30" fill="${RED}"/></g></svg>`;
+  const save = async (w, h, bg, inner, name) => {
+    await page.setViewportSize({ width: w, height: h });
+    await page.setContent(`${base}<body style="width:${w}px;height:${h}px;${bg ? `background:${bg}` : ''}">${inner}</body>`, { waitUntil: 'networkidle' });
+    await page.evaluate(() => document.fonts.ready);
+    await page.screenshot({ path: path.join(dir, name), omitBackground: !bg, ...(name.endsWith('.jpg') ? { type: 'jpeg', quality: 95 } : {}) });
+  };
+  const word = c => `<div class="w" style="color:${c}">time<i></i>hq</div>`;
+  await save(1080, 1080, INK, icon(CREAM, .66), 'profile-picture.jpg');
+  await save(1080, 1080, null, icon(INK, .9), 'icon-dark-on-transparent.png');
+  await save(1080, 1080, null, icon(CREAM, .9), 'icon-light-on-transparent.png');
+  await save(2000, 700, CREAM, word(INK), 'name-on-cream.png');
+  await save(2000, 700, INK, word(CREAM), 'name-on-black.png');
+  await save(2000, 700, null, word(INK), 'name-dark-on-transparent.png');
+  await save(2000, 700, null, word(CREAM), 'name-light-on-transparent.png');
 }
 (async () => {
   const only = process.argv.slice(2);
@@ -78,9 +99,6 @@ function html(s, i, total, isSeries) {
     }
     console.log(p.id, p.slides.length, 'slides');
   }
-  if (!only.length || only.includes('profile-picture')) {
-    await page.setViewportSize({ width: 1080, height: 1080 });
-    await shot(`<body style="margin:0;background:${CREAM}"><svg width="1080" height="1080"><circle cx="540" cy="540" r="390" fill="${RED}"/>${tick(536, 530, 8.2, '#fff')}</svg></body>`, path.join(OUT, 'profile-picture.jpg'));
-  }
+  if (!only.length || only.includes('logo')) await logo(browser, page);
   await browser.close();
 })();
